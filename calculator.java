@@ -17,8 +17,8 @@ public class Calculator {
     /**
      * Multiplies two numbers
      */
-    public double multiply(double a, double b) {
-        return a * b;
+    public double multiply(double a, double b, double c) {
+        return a * b * c;
     }
     
     /**
