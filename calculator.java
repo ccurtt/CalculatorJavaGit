@@ -3,8 +3,8 @@ public class Calculator {
     /**
      * Adds two numbers
      */
-    public double add(double a, double b, double c) {
-        return a + b + c;
+    public double add(double a, double b, double c, double d) {
+        return a + b + c + d;
     }
     
     /**
