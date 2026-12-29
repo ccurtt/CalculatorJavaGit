@@ -8,7 +8,7 @@ public class Calculator {
     }
     
     /**
-     * Subtracts b from a
+     * Subtracts b from a //comment
      */
     public double subtract(double a, double b) {
         return a - b;
